@@ -13,9 +13,9 @@
     "gifs": "node scripts/record-gifs.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/hanken-grotesk": "^5.3.0",
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "lucide-react": "^1.73.0",
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "lucide-react": "^1.88.0",
     "pyodide": "^314.0.8",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -23,15 +23,15 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "gifenc": "^1.0.3",
-    "oxlint": "^1.90.0",
-    "playwright-core": "^1.65.1",
+    "oxlint": "^1.96.0",
+    "playwright-core": "^1.65.2",
     "pngjs": "^7.0.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6"
+    "vite": "^8.4.1"
   },
   "description": "An EEG workbench that runs in your browser: clean, analyse and export EEG recordings with nothing to install.",
   "license": "Apache-2.0",
